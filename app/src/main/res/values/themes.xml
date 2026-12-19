@@ -1,0 +1,1 @@
+<resources><style name="Theme.Maya" parent="android:Theme.Material.NoActionBar"><item name="android:statusBarColor">#050914</item><item name="android:navigationBarColor">#050914</item><item name="android:windowBackground">#050914</item></style><style name="Theme.Maya.Splash" parent="Theme.Maya"><item name="android:windowBackground">@color/maya_bg</item></style></resources>
